@@ -1,6 +1,6 @@
 #!/bin/bash
 if [ $# -eq 0 ]; then
-	echo "Напиши путь"
+	echo "Напиши path"
 		exit 1
 else
 	for f in "$1"/*.txt; do
