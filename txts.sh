@@ -5,7 +5,7 @@ if [ $# -eq 0 ]; then
 else
 	for f in "$1"/*.txt; do
 		if [ -f "$f" ]; then
-			echo "Нашёл файл: $f"
+			echo "Нашёл file: $f"
 		fi
 	done
 fi
